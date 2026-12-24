@@ -20,7 +20,7 @@ redirect_from:
   </nav>
   <div class="academic-frame">
     <header class="identity">
-      <img class="portrait" src="/images/LiuHeprofile.jpg" width="86" height="86" alt="Liu He">
+      <img class="portrait" src="/images/LiuHeprofile.jpg" width="136" height="136" alt="Liu He">
       <div class="identity-copy">
         <h1>Liu He <span lang="zh">何浏</span></h1>
         <p class="affiliation">University of Science and Technology of China</p>
