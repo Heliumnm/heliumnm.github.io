@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    {% include seo.html %}
+    <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+    <link rel="stylesheet" href="/assets/css/homepage.css">
+    <link rel="alternate" type="application/atom+xml" href="/feed.xml" title="{{ site.title | escape }}">
+  </head>
+  <body>
+    {{ content }}
+    <footer>
+      <p>&copy; {{ site.time | date: '%Y' }} {{ site.name }} · <a href="/feed.xml">Feed</a> · Powered by <a href="https://jekyllrb.com/">Jekyll</a> and <a href="https://github.com/academicpages/academicpages.github.io">AcademicPages</a></p>
+      <div class="visitor-map" role="region" aria-label="Visitor map">
+        <script src="https://cdn.livetrafficfeed.com/static/mapjs/live.js?ro=1&amp;rat=58&amp;typ=1&amp;mv=436e410b8ca0d4b8"></script>
+        <noscript><a href="https://livetrafficfeed.com/live-maps-visitor" aria-label="Live Maps Visitor"></a></noscript>
+      </div>
+    </footer>
+  </body>
+</html>
