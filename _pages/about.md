@@ -16,7 +16,6 @@ redirect_from:
     <a href="#news">News</a>
     <a href="#publications">Publications</a>
     <a href="#projects">Projects</a>
-    <a href="#teaching">Teaching</a>
     <a href="#misc">Misc</a>
   </nav>
   <div class="academic-frame">
@@ -67,7 +66,7 @@ redirect_from:
           <div>
             <h3><a href="https://doi.org/10.1609/icwsm.v19i1.35936" target="_blank" rel="noopener">Same Vaccine, Different Voices: A Cross-Modality Analysis of HPV Vaccine Discourse on Social Media</a></h3>
             <p>Zhu, M.*, <strong>He, L.*</strong>, Zhao, H., Su, R., Zhang, L., &amp; Hu, B.</p>
-            <p class="paper-note"><strong>Student co-first author</strong> · Lightning talk · Master’s thesis · <a href="https://heliumnm.github.io/same-vaccine-diff-voices/" target="_blank" rel="noopener">Project homepage</a></p>
+            <p class="paper-note"><strong>First student author</strong> · Lightning talk · Master’s thesis · <a href="https://heliumnm.github.io/same-vaccine-diff-voices/" target="_blank" rel="noopener">Project homepage</a></p>
             <p>* Mengxiao Zhu and Liu He contributed equally.</p>
           </div>
         </div>
@@ -115,11 +114,6 @@ redirect_from:
           <p>For my master’s thesis, I drew on Marshall McLuhan’s idea that “the medium is the message” to ask how discussions of HPV vaccination vary across text, audio, and video. Using the Health Belief Model as a framework, I compared which concerns people emphasized. Weibo posts often focused on barriers to vaccination, Ximalaya podcasts explored different viewpoints in depth, and Douyin videos highlighted personal stories. <a href="https://heliumnm.github.io/same-vaccine-diff-voices/" target="_blank" rel="noopener">Project homepage</a></p>
         </div>
         <p class="more-projects"><a href="/projects/" target="_blank" rel="noopener">More projects and industry experience</a> · <a href="https://ustc360.notion.site/e4f2c55693e841758f38b103bfdf2fff?pvs=4" target="_blank" rel="noopener">USTC360</a></p>
-      </section>
-      <section id="teaching" class="academic-teaching">
-        <h2>Teaching &amp; mentorship</h2>
-        {% assign teaching = site.pages | where: "permalink", "/teaching/" | first %}
-        {{ teaching.content | markdownify | replace: '<h2', '<h3' | replace: '</h2>', '</h3>' }}
       </section>
       <section id="misc" class="academic-misc">
         <h2>Miscellaneous</h2>
